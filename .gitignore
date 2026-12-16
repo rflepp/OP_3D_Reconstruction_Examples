@@ -1,4 +1,3 @@
-# Only the encrypted build (docs/) and the encryption tooling are published.
-# The plaintext page (site/) stays local.
+# docs/ is the published page (GitHub Pages, main /docs); site/ is the local working copy.
 site/
 __pycache__/
