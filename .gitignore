@@ -1,0 +1,4 @@
+# Only the encrypted build (docs/) and the encryption tooling are published.
+# The plaintext page (site/) stays local.
+site/
+__pycache__/
